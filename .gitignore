@@ -1,0 +1,17 @@
+data/
+outputs/*
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+*.xlsx
+*.xls
+*.csv
+*.parquet
+*.zip
+*.7z
+*.rar
+*.db
+*.sqlite
